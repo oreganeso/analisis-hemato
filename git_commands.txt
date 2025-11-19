@@ -1,0 +1,41 @@
+# 🚀 COMANDOS PARA SUBIR A GITHUB
+
+# 1. Inicializar repositorio Git (si no existe)
+git init
+
+# 2. Agregar todos los archivos
+git add .
+
+# 3. Hacer commit inicial
+git commit -m "🩸 Aplicación de análisis hematológico completa con Q-Q plots y KDE"
+
+# 4. Crear repositorio en GitHub primero:
+#    - Ve a github.com
+#    - Clic en "New repository"
+#    - Nombre: "analisis-hematologico"
+#    - Descripción: "Aplicación web para análisis estadístico de valores hematológicos"
+#    - Público o Privado (tu elección)
+#    - NO inicializar con README (ya tienes uno)
+
+# 5. Conectar con tu repositorio (REEMPLAZA TU_USUARIO con tu nombre de usuario)
+git remote add origin https://github.com/TU_USUARIO/analisis-hematologico.git
+
+# 6. Subir a GitHub
+git push -u origin main
+
+# 7. Si tienes problemas con la rama principal, usa:
+git branch -M main
+git push -u origin main
+
+# ========================================
+# COMANDOS PARA ACTUALIZACIONES FUTURAS
+# ========================================
+
+# Agregar cambios
+git add .
+
+# Commit con mensaje descriptivo
+git commit -m "Descripción de los cambios"
+
+# Subir cambios
+git push
